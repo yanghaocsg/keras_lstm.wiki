@@ -131,3 +131,73 @@ These sections were designed so that you understand the model architecture quick
 stand how to implement it with Keras with a worked example, and provide you with ways of
 deepening that understanding.
 
+## About LSTM Models
+- The LSTM network is the starting point. What you are really interested in is how to use the
+LSTM to address sequence prediction problems. The way that the LSTM network is used
+as layers in sophisticated network architectures. The way that you will get good at applying
+LSTMs is by knowing about the dierent useful LSTM networks and how to use them.
+The whole middle section of this book focuses on teaching you about the dierent LSTM
+architectures. To give you an idea of what is coming, the list below summarizes each of the
+LSTM architectures presented in this book. Some have standard names and for some, I've
+assigned a standard name to help you dierentiate them from other architectures.
+- Vanilla LSTM. Memory cells of a single LSTM layer are used in a simple network
+structure.
+- Stacked LSTM. LSTM layers are stacked one on top of another into deep networks.
+- CNN LSTM. A convolutional neural network is used to learn features in spatial input
+like images and the LSTM can be used to support a sequence of images as input or
+generate a sequence in response to an image.
+- Encoder-Decoder LSTM. One LSTM network encodes input sequences and a separate
+LSTM network decodes the encoding into an output sequence.
+- Bidirectional LSTM. Input sequences are presented and learned both forward and
+backward.
+- Generative LSTM. LSTMs learn the structure relationship in input sequences so well
+that they can generate new plausible sequences.
+
+## About Prediction Problems
+- The book uses small invented test problems to demonstrate each LSTM architecture instead of
+experimental or real-world datasets. This decision was very intentional and the reason behind
+this decision is as follows:
+- Size. Demonstration problems must be small. I do not want you to have to download
+tens of gigabytes of text or images before being able to explore a new LSTM architecture.
+Small examples mean that we can get on with the example with modest time, memory
+and CPU requirements.
+-  Complexity. Demonstration problems must be easy to understand. I do not want you to
+get bogged down in the detail of a specic application example, especially if the application
+is image data and you are only interested in time series or text problems.
+- Tuning. Demonstration problems must be able to scale in diculty. It is important that
+the diculty of the demonstration problems can be easily tuned, so that they provide a
+starting point for your own experimentation.
+- Focus. The prediction problems are not the focus of this book. The goal of the book is
+to teach you how to use LSTMs, specic the dierent useful LSTM architectures. The
+focus is not the application of LSTMs to one specically application area. The problem
+description sections of each lesson are already large enough.
+- Adaptability. The examples must provide a template for your own projects. I want you
+be able to review each LSTM architecture demonstration and clearly see how it works. So
+much so, that I want you to be able to copy it into your own project, delete the functions
+for the test problem and start experimenting immediately on your own sequence prediction
+problems.
+A total of 6 dierent sequence prediction problems were devised, one for each of the LSTM
+architectures demonstrated. Below is a summary of the sequence prediction problems used in
+the book. They are covered in much more detail later.
+- Echo Sequence Prediction Problem. Given an input sequence of random integers,
+remember and predict the random integer at a specic input location. This is a sequence
+classication problem and is addressed with a many-to-one prediction model.
+- Damped Sine Wave Prediction Problem. Given the input of multiple time steps of
+a damped sine wave, predict the next few time steps of the sequence. This is a sequence
+prediction problem or a multi-step time series forecasting problem and is addressed with a
+many-to-one prediction model (not a many-to-many model as you might expect).
+- Moving Square Video Prediction Problem. Given a video sequence of images
+showing a square moving, predict the direction the square is moving. This is a sequence
+classication problem and is addressed with a many-to-one prediction model.
+- Addition Prediction Problem. Given a sequence of characters representing the sum
+of multiple terms, predict the sequence of characters that represent the result of the
+mathematical operation. This is a sequence-to-sequence classication problem and is
+addressed with a many-to-many prediction model.
+- Cumulative Sum Prediction Problem. Given an input sequence of random real values,
+predict a classication of whether the index has reached a cumulative sum threshold. This
+is a sequence-to-sequence classication problem or a time step classication problem and
+is addressed with a many-to-many prediction model.
+- Shape Generation Problem. Given a catalog of example 2D shapes of a specic
+type, generate a new random shape that conforms to the general rules of the shape (e.g.
+consistent length and width of a rectangle). This is a sequence generation problem and is
+addressed with a one-to-one prediction model.
