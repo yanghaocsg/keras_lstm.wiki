@@ -178,7 +178,7 @@ much so, that I want you to be able to copy it into your own project, delete the
 for the test problem and start experimenting immediately on your own sequence prediction
 problems.
 
-A total of 6 dierent sequence prediction problems were devised, one for each of the LSTM
+A total of 6 different sequence prediction problems were devised, one for each of the LSTM
 architectures demonstrated. Below is a summary of the sequence prediction problems used in
 the book. They are covered in much more detail later.
 - Echo Sequence Prediction Problem. Given an input sequence of random integers,
@@ -203,3 +203,62 @@ is addressed with a many-to-many prediction model.
 type, generate a new random shape that conforms to the general rules of the shape (e.g.
 consistent length and width of a rectangle). This is a sequence generation problem and is
 addressed with a one-to-one prediction model.
+
+## About Python Code Examples
+The code examples were carefully designed to demonstrate the purpose of a given lesson. For
+this reason, the examples are highly targeted.
+
+- LSTM architectures are demonstrated on experimental problems to keep the focus on the
+model.
+- Contrived demonstration problems can generally be scaled in terms of their complexity if
+you wish to make the examples more challenging.
+- Model congurations used were discovered through trial and error are skillful, but not
+optimized. This leaves the door open for you to explore new and possibly better congu-
+rations.
+- Code examples are complete and standalone. The code for each lesson will run as-is with
+no code from prior lessons or third parties required beyond the installation of the required
+packages.
+
+A complete working example is presented with each chapter for you to inspect and copy-
+and-paste. All source code is also provided with the book and I would recommend running
+the provided les whenever possible to avoid any copy-paste issues. The provided code was
+developed in a text editor and intended to be run on the command line. No special IDE or
+notebooks are required. If you are using a more advanced development environment and are
+having trouble, try running the example from the command line instead.
+Neural network algorithms like LSTMs are stochastic. This means that they will make
+different predictions when the same model conguration is trained on the same training data.
+On top of that, each experimental problem in this book is based around generating stochastic
+input sequences. As a result, this means you will not get exactly the same sample output
+presented in this book. This is by design. I want you to get used to the stochastic nature of the
+neural network algorithms. If this bothers you, please note:
+- You can re-run a given example a few times and your results should be close to the values
+reported.
+- You can make the output consistent by xing the NumPy random number seed.
+- You can develop a robust estimate of the skill of a model by tting and evaluating it
+multiple times and taking the average of the nal skill score (highly recommended).
+
+All code examples were tested with Python 2 and Python 3 with Keras 2. All code examples
+will run on modest and modern computer hardware and were executed on a CPU. No GPUs are
+required to run the presented examples, although a GPU would make the code run faster.
+I am only human and there may be a bug in the sample code. If you discover a bug, please
+let me know so I can fix it and update the book.
+
+## About Further Reading
+
+Each lesson includes a list of further reading resources. This may include:
+- Research papers.
+- Books and book chapters.
+- Webpages.
+- API documentation.
+
+Wherever possible, I try to list and link to the relevant API documentation for key objects
+and functions used in each lesson so you can learn more about them. When it comes to research
+papers, I try to list papers that are rst to use a specic technique or rst in a specic problem
+domain. These are not required reading, but can give you more technical details, theory, and
+conguration details if you're looking for it. Wherever possible, I have tried to link to the
+freely available version of the paper on http://ArXiv.org. You can search for and download
+any of the papers listed on Google Scholar Search https://scholar.google.com/. Wherever
+possible, I have tried to link to books on Amazon.
+I don't know everything, and if you discover a good resource related to a given lesson, please
+let me know so I can update the book.
+
