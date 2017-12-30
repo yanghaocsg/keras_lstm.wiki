@@ -154,7 +154,8 @@ backward.
 that they can generate new plausible sequences.
 
 ## About Prediction Problems
-- The book uses small invented test problems to demonstrate each LSTM architecture instead of
+
+The book uses small invented test problems to demonstrate each LSTM architecture instead of
 experimental or real-world datasets. This decision was very intentional and the reason behind
 this decision is as follows:
 - Size. Demonstration problems must be small. I do not want you to have to download
@@ -176,6 +177,7 @@ be able to review each LSTM architecture demonstration and clearly see how it wo
 much so, that I want you to be able to copy it into your own project, delete the functions
 for the test problem and start experimenting immediately on your own sequence prediction
 problems.
+
 A total of 6 dierent sequence prediction problems were devised, one for each of the LSTM
 architectures demonstrated. Below is a summary of the sequence prediction problems used in
 the book. They are covered in much more detail later.
