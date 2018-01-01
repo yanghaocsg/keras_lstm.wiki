@@ -10,7 +10,7 @@ suited.
 This lesson is divided into 7 parts; they are:
 1. The CNN LSTM.
 2. Moving Square Video Prediction Problem.
-3. Dene and Compile the Model.
+3. Define and Compile the Model.
 4. Fit the Model.
 5. Evaluate the Model.
 6. Make Predictions With the Model.
