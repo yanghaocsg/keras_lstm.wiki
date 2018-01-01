@@ -10,7 +10,7 @@ tion problem.
 This lesson is divided into 7 parts; they are:
 1. The Encoder-Decoder LSTM.
 2. Addition Prediction Problem.
-3. Dene and Compile the Model.
+3. Define and Compile the Model.
 4. Fit the Model.
 5. Evaluate the Model.
 6. Make Predictions With the Model.
