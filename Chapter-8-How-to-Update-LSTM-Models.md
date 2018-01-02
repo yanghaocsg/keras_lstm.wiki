@@ -6,7 +6,7 @@ After completing this lesson, you will know:
 - The 4 key approaches to consider when developing an updated LSTM model with new
 data.
 
-#14.0.2 Lesson Overview
+# 14.0.2 Lesson Overview
 This lesson is divided into 3 parts; they are:
 1. What About New Data?
 2. What Is LSTM Model Updating?
